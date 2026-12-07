@@ -215,7 +215,7 @@ export default function Home() {
               const className =
                 "flex items-center gap-3 rounded-xl px-3 py-3 text-start text-[13px] font-medium text-slate-500 transition-all hover:bg-indigo-50 hover:text-indigo-600";
 
-              if (item.href) {
+              if ("href" in item) {
                 return (
                   <Link
                     key={item.key}
